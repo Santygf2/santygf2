@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=190&section=header&text=Santiago%20Grajales%20Franco&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=Desarrollo%20Full%20Stack%20%7C%20Web%20%26%20M%C3%B3vil&descAlignY=60&descSize=16" width="100%" alt="Portada: Santiago Grajales Franco, desarrollador full stack">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=190&section=header&text=Santiago%20Grajales%20Franco&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=Desarrollo%20Full%20Stack%20%7C%20Web%20y%20M%C3%B3vil&descAlignY=60&descSize=16" width="100%" alt="Portada: Santiago Grajales Franco, desarrollador full stack">
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=600&lines=Construyo+experiencias+web+y+m%C3%B3viles;Del+prototipo+al+despliegue;Aprendiendo%2C+creando+y+mejorando+cada+d%C3%ADa" alt="Animación: construyo experiencias web y móviles, del prototipo al despliegue"></a>
 
