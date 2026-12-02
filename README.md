@@ -1,6 +1,8 @@
-# Hola, soy Santiago Grajales Franco 👋
-
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=190&section=header&text=Santiago%20Grajales%20Franco&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=Desarrollo%20Full%20Stack%20%7C%20Web%20%26%20M%C3%B3vil&descAlignY=60&descSize=16" width="100%" alt="Portada: Santiago Grajales Franco, desarrollador full stack">
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=600&lines=Construyo+experiencias+web+y+m%C3%B3viles;Del+prototipo+al+despliegue;Aprendiendo%2C+creando+y+mejorando+cada+d%C3%ADa" alt="Animación: construyo experiencias web y móviles, del prototipo al despliegue"></a>
 
 **Desarrollador de Software Full Stack — Web & Móvil**  
 Aprendiz de **Análisis y Desarrollo de Software (ADSO)** en el SENA, sede Itagüí, Colombia.
@@ -11,7 +13,7 @@ Aprendiz de **Análisis y Desarrollo de Software (ADSO)** en el SENA, sede Itag�
 
 </div>
 
-Soy desarrollador de aplicaciones web y móviles con enfoque full stack. Me gusta convertir ideas en soluciones útiles, construir APIs, diseñar experiencias claras e llevar proyectos desde el prototipo hasta el despliegue. Disfruto trabajar con tecnologías modernas y seguir buenas prácticas de diseño, desarrollo, contenerización y entrega continua.
+Soy desarrollador de aplicaciones web y móviles con enfoque full stack. Me gusta convertir ideas en soluciones útiles, construir APIs y diseñar experiencias claras, llevando proyectos desde el prototipo hasta el despliegue. Disfruto trabajar con tecnologías modernas y seguir buenas prácticas de diseño, desarrollo, contenerización y entrega continua.
 
 ## 🛠️ Stack tecnológico
 
@@ -101,3 +103,7 @@ Landing page responsiva para presentar perfil profesional, habilidades y proyect
 
 <!-- Próximamente: LinkedIn -->
 <!-- Próximamente: Correo electrónico -->
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=90&section=footer" width="100%" alt="">
+</div>
